@@ -1,0 +1,8 @@
+/* The list of methods at checkout and the "still confirming" line of the thank-you page. */
+
+.ccczpay-pending {
+	padding: .75em 1em;
+	border-left: 4px solid #dba617;
+	background: rgba(219, 166, 23, .08);
+}
+

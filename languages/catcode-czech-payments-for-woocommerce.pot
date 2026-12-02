@@ -1,0 +1,351 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CatCode Czech Payments for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://catcode.com.ua/\n"
+"PO-Revision-Date: 2026-11-01 00:00+0000\n"
+"Last-Translator: CatCode <info@catcode.com.ua>\n"
+"Language-Team: CatCode\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: catcode-czech-payments-for-woocommerce\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "CatCode Czech Payments for WooCommerce"
+msgstr ""
+
+msgid "GoPay and Comgate for WooCommerce, for shops in the Czech Republic and Slovakia: cards, Apple Pay, Google Pay, bank buttons and QR payments. Orders are confirmed by the payment provider's API, with block checkout and HPOS."
+msgstr ""
+
+msgid "Two copies of the Czech Payments plugin by CatCode are active. Keep one of them: deactivate the other copy on the Plugins screen."
+msgstr ""
+
+msgid "Czech Payments by CatCode needs WooCommerce to be installed and active."
+msgstr ""
+
+msgid "You are not allowed to do this."
+msgstr ""
+
+msgid "The gateway is not available."
+msgstr ""
+
+msgid "Czech Payments is connected and working."
+msgstr ""
+
+msgid "If it works well for you, a short review helps us keep improving it."
+msgstr ""
+
+msgid "Leave a review"
+msgstr ""
+
+msgid "Re-check the %s payment"
+msgstr ""
+
+msgid "paid"
+msgstr ""
+
+msgid "on hold, see the order notes"
+msgstr ""
+
+msgid "the money is on its way"
+msgstr ""
+
+msgid "nobody has tried to pay yet"
+msgstr ""
+
+msgid "not paid yet"
+msgstr ""
+
+msgid "not completed"
+msgstr ""
+
+msgid "nothing new"
+msgstr ""
+
+msgid "the provider could not be asked (see WooCommerce → Status → Logs, source cc-czpay)"
+msgstr ""
+
+msgid "%1$s: payment re-checked — %2$s."
+msgstr ""
+
+msgid "the card limit was reached"
+msgstr ""
+
+msgid "a technical problem at the card issuer"
+msgstr ""
+
+msgid "declined by the card issuer"
+msgstr ""
+
+msgid "wrong card number"
+msgstr ""
+
+msgid "the card is blocked"
+msgstr ""
+
+msgid "insufficient funds"
+msgstr ""
+
+msgid "the card has expired"
+msgstr ""
+
+msgid "wrong CVV/CVC code"
+msgstr ""
+
+msgid "3-D Secure verification failed"
+msgstr ""
+
+msgid "the card cannot be used for this payment"
+msgstr ""
+
+msgid "cards from this region are not accepted"
+msgstr ""
+
+msgid "cancelled by the buyer"
+msgstr ""
+
+msgid "the bank transfer was not completed"
+msgstr ""
+
+msgid "not paid in full"
+msgstr ""
+
+msgid "the bank consent (PSD2) was not given or was declined"
+msgstr ""
+
+msgid "Checking…"
+msgstr ""
+
+msgid "Enter an e-mail address — the key is sent there."
+msgstr ""
+
+msgid "Network error — please try again."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "%1$s: the payment could not be started — %2$s"
+msgstr ""
+
+msgid "In the Comgate Client Portal: Integration → E-shop settings → your shop → E-shop connection. Take the identifier and the password from there, add the IP address of this server to the allowed list, and paste this address as the URL for the background payment result:<br><code>%s</code>"
+msgstr ""
+
+msgid "Check the shop identifier and the password, and that the IP address of this server is on the allowed list of the connection in the Client Portal."
+msgstr ""
+
+msgid "Test mode"
+msgstr ""
+
+msgid "Create test payments, no real money moves"
+msgstr ""
+
+msgid "Uses the same shop identifier and password as live payments."
+msgstr ""
+
+msgid "Shop identifier"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Stored encrypted in the database. It also verifies the notifications from Comgate."
+msgstr ""
+
+msgid "Payment card"
+msgstr ""
+
+msgid "Bank buttons"
+msgstr ""
+
+msgid "Pay later"
+msgstr ""
+
+msgid "Instalment purchase"
+msgstr ""
+
+msgid "Pay in thirds"
+msgstr ""
+
+msgid "The payment was not completed, so nothing was charged. You can try again or choose another payment method."
+msgstr ""
+
+msgid "We are waiting for the payment to arrive, which can take a while with a bank transfer. This page updates by itself; you will also get an e-mail."
+msgstr ""
+
+msgid "Your payment is still being confirmed. This page updates by itself; you will also get an e-mail."
+msgstr ""
+
+msgid "Payment confirmed — updating the page…"
+msgstr ""
+
+msgid "The payment was not completed. Updating the page…"
+msgstr ""
+
+msgid "The payment has not been confirmed yet. We will e-mail you as soon as it is."
+msgstr ""
+
+msgid "GoID, ClientID and ClientSecret are in the GoPay merchant account; the sandbox has its own set. GoPay is told the notification address with every payment, so there is nothing to paste into GoPay."
+msgstr ""
+
+msgid "Check the GoID, ClientID and ClientSecret; the sandbox and production have different ones."
+msgstr ""
+
+msgid "Use the GoPay sandbox with the sandbox credentials below"
+msgstr ""
+
+msgid "Live GoID"
+msgstr ""
+
+msgid "Live ClientID"
+msgstr ""
+
+msgid "Live ClientSecret"
+msgstr ""
+
+msgid "Stored encrypted in the database."
+msgstr ""
+
+msgid "Sandbox GoID"
+msgstr ""
+
+msgid "Sandbox ClientID"
+msgstr ""
+
+msgid "Sandbox ClientSecret"
+msgstr ""
+
+msgid "Bank transfer and QR payment"
+msgstr ""
+
+msgid "Cards, Apple Pay, Google Pay, bank buttons and QR payments on the secure %s page. An order is marked paid only when the provider itself confirms the payment, even if the buyer closes the tab before coming back."
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Accept payments with %s"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Payment method name the buyer sees at checkout."
+msgstr ""
+
+msgid "Pay online with %s"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Card, Apple Pay, Google Pay, bank transfer or QR code. You complete the payment on the secure %s page."
+msgstr ""
+
+msgid "%s account"
+msgstr ""
+
+msgid "Connection check"
+msgstr ""
+
+msgid "Offered methods"
+msgstr ""
+
+msgid "Leave empty to offer everything enabled on your %s account. A method missing there stays hidden even when selected here."
+msgstr ""
+
+msgid "Orders"
+msgstr ""
+
+msgid "Order status after payment"
+msgstr ""
+
+msgid "Processing"
+msgstr ""
+
+msgid "Completed"
+msgstr ""
+
+msgid "Debug log"
+msgstr ""
+
+msgid "Write every payment step to the WooCommerce log (source: cc-czpay). Secrets are never logged; errors are logged even when this is off."
+msgstr ""
+
+msgid "saved — leave empty to keep it"
+msgstr ""
+
+msgid "Remove the saved value"
+msgstr ""
+
+msgid "Check connection"
+msgstr ""
+
+msgid "Uses the mode and credentials on this screen, even before you save. No payment is created."
+msgstr ""
+
+msgid "The credentials for this mode are not complete. Until then %s stays hidden at checkout."
+msgstr ""
+
+msgid "%s is not available right now. Please try again in a minute or choose another payment method."
+msgstr ""
+
+msgid "%1$s could not be reached from this server: %2$s"
+msgstr ""
+
+msgid "%1$s answered: %2$s"
+msgstr ""
+
+msgid "%1$s does not accept payments in %2$s."
+msgstr ""
+
+msgid "Awaiting the %s payment."
+msgstr ""
+
+msgid "Fill in the credentials for this mode first."
+msgstr ""
+
+msgid "Payment methods enabled on the account: %d."
+msgstr ""
+
+msgid "Warning: %1$s does not take %2$s, the currency of this shop. The method stays hidden at checkout."
+msgstr ""
+
+msgid "The site did not answer a test request to its own notification address (%s). If a security plugin or firewall blocks it, an order whose buyer closed the tab stays unpaid until someone re-checks it: let requests to it through."
+msgstr ""
+
+msgid "Connected to %s in test mode: no real money moves."
+msgstr ""
+
+msgid "Connected to %s live: payments are real."
+msgstr ""
+
+msgid "Order %s"
+msgstr ""
+
+msgid "%1$s reports a refund of payment %2$s made outside this order screen. Update the order status yourself if needed."
+msgstr ""
+
+msgid "%1$s reports one more payment of %2$s (%3$s) for an order that is already paid. Check the portal and refund the extra payment."
+msgstr ""
+
+msgid "%1$s: the payment does not match the order (received %2$s, due %3$s%4$s). Check it in the portal before shipping."
+msgstr ""
+
+msgid "test mode, no real money"
+msgstr ""
+
+msgid "%1$s: payment received — %2$s%3$s, payment %4$s%5$s."
+msgstr ""
+
+msgid "%s: the order had been cancelled before the payment was confirmed, so it is now marked paid again. Check the stock of its products."
+msgstr ""
+
+msgid "%1$s: the buyer has chosen how to pay and the result is not known yet (payment %2$s). The order will update by itself when it is."
+msgstr ""
+
+msgid "%1$s: payment %2$s was not completed%3$s. The buyer can try again from the order page."
+msgstr ""
+
+msgid "%1$s: the buyer left the payment page without paying (payment %2$s). They can try again from the order page."
+msgstr ""

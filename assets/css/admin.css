@@ -1,0 +1,24 @@
+/* Admin chrome for the settings screens. */
+
+#mainform .description.ccczpay-ok {
+	color: #1a7f37;
+}
+
+#mainform .description.ccczpay-err {
+	color: #b32d2e;
+}
+
+.ccczpay-check-lines {
+	margin: 6px 0 0 18px;
+	list-style: disc;
+	max-width: 760px;
+}
+
+.ccczpay-check-lines:empty {
+	display: none;
+}
+
+.ccczpay-journal code {
+	white-space: nowrap;
+}
+
